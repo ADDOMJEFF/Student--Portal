@@ -1,0 +1,51 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #f4f6f9; color: #333; min-height: 100vh; }
+.navbar { background: #1e3a8a; color: white; display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; box-shadow: 0 2px 8px rgba(0,0,0,0.15); }
+.navbar .brand { font-size: 1.3rem; font-weight: bold; color: white; text-decoration: none; }
+.nav-links a { color: #cbd5e1; text-decoration: none; margin-left: 1.5rem; transition: color .2s; }
+.nav-links a:hover { color: white; }
+.container { max-width: 1100px; margin: 2rem auto; padding: 0 1rem; }
+h2 { margin-bottom: 1.2rem; color: #1e3a8a; }
+.hero { background: linear-gradient(135deg, #3b82f6, #1e3a8a); color: white; padding: 4rem 2rem; border-radius: 12px; text-align: center; box-shadow: 0 6px 20px rgba(30,58,138,0.3); }
+.hero h1 { font-size: 2.2rem; margin-bottom: 1rem; }
+.hero p { font-size: 1.1rem; margin-bottom: 2rem; opacity: 0.95; }
+.btn { display: inline-block; padding: 0.65rem 1.4rem; border: none; border-radius: 8px; font-size: 1rem; cursor: pointer; text-decoration: none; transition: transform .15s, box-shadow .15s; }
+.btn:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+.btn-primary { background: #2563eb; color: white; }
+.btn-secondary { background: #e2e8f0; color: #1e3a8a; }
+.btn-sm { padding: 0.4rem 0.9rem; font-size: 0.9rem; background: #2563eb; color: white; }
+.form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+.form-group { display: flex; flex-direction: column; }
+.form-group.full-width { grid-column: 1 / -1; }
+.form-group label { margin-bottom: 0.4rem; font-weight: 600; color: #475569; }
+.form-group input, .form-group select, .form-group textarea { padding: 0.65rem; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 1rem; background: #fff; }
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37,99,235,0.15); }
+.alert { padding: 1rem; border-radius: 8px; margin-bottom: 1.2rem; font-weight: 500; }
+.alert-success { background: #d1fae5; color: #065f46; border-left: 4px solid #10b981; }
+.alert-error { background: #fee2e2; color: #991b1b; border-left: 4px solid #ef4444; }
+.filter-bar { display: flex; flex-wrap: wrap; gap: 0.6rem; background: white; padding: 1rem; border-radius: 10px; margin-bottom: 1.2rem; box-shadow: 0 2px 8px rgba(0,0,0,0.05); align-items: center; }
+.filter-bar input, .filter-bar select { padding: 0.55rem; border: 1px solid #cbd5e1; border-radius: 6px; }
+.table-wrapper { background: white; border-radius: 10px; overflow-x: auto; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 0.9rem 1rem; text-align: left; border-bottom: 1px solid #e2e8f0; }
+th { background: #f8fafc; color: #1e3a8a; font-weight: 600; }
+tr:hover { background: #f9fafb; }
+td.empty { text-align: center; color: #94a3b8; padding: 2rem; }
+.badge { display: inline-block; padding: 0.3rem 0.7rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; }
+.badge-green { background: #d1fae5; color: #065f46; }
+.badge-gray { background: #e2e8f0; color: #475569; }
+.view-card { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+.view-header { display: flex; align-items: center; gap: 1.5rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 1.2rem; margin-bottom: 1.5rem; }
+.profile-img { width: 120px; height: 120px; object-fit: cover; border-radius: 50%; border: 4px solid #2563eb; }
+.muted { color: #64748b; }
+.info-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem 2rem; margin-bottom: 1.5rem; }
+.info-grid > div { display: flex; justify-content: space-between; padding: .4rem 0; border-bottom: 1px dashed #e2e8f0; }
+.info-grid .full-width { grid-column: 1 / -1; }
+.status-box { background: #f1f5f9; padding: 1.2rem; border-radius: 8px; margin-bottom: 1.5rem; }
+.status-box label { font-size: 1.05rem; cursor: pointer; }
+.status-box p { margin-top: .6rem; }
+@media (max-width: 700px) {
+    .form-grid, .info-grid { grid-template-columns: 1fr; }
+    .navbar { flex-direction: column; gap: .8rem; }
+    .nav-links a { margin: 0 .6rem; }
+}
